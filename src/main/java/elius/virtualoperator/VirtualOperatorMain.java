@@ -42,7 +42,7 @@ public class VirtualOperatorMain {
         ServerConfig config = new ServerConfig()
             .setStaticResources("src/main/resources/html")
             .setPackageJAXRS("elius.webapp.framework.api","elius.virtualoperator.api")
-            .addFilter("/api/evo-disabled/*", AuthenticationFilter.class)
+            .addFilter("/api/evo/*", AuthenticationFilter.class)
             .addFilter("/*", SecurityRedirectFilter.class);
         
         // Start web application server with the selected life cycle
